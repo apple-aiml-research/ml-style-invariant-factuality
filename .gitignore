@@ -1,0 +1,13 @@
+.DS_Store
+.claude_tmp/
+__pycache__/
+*.pyc
+
+# Generated data and results are produced by the pipeline — not committed.
+data/generated/
+data/audit/
+results/
+*.log
+
+# WiCE sub_claim data (not used by this benchmark)
+data/wice/sub_claim/

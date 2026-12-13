@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please consider citing our paper if you find this work useful in your research."
+title: "ml-style-invariant-factuality"
+url: "https://github.com/apple-aiml-research/ml-style-invariant-factuality"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: "Anonymous"
+      given-names: "Authors"
+  title: "RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges"
+  year: 2027
