@@ -3,9 +3,15 @@ message: "Please consider citing our paper if you find this work useful in your 
 title: "ml-style-invariant-factuality"
 url: "https://github.com/apple-aiml-research/ml-style-invariant-factuality"
 preferred-citation:
-  type: conference-paper
+  type: article
   authors:
-    - family-names: "Anonymous"
-      given-names: "Authors"
-  title: "RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges"
-  year: 2027
+    - family-names: "Xu"
+      given-names: "Juan"
+    - family-names: "Liu"
+      given-names: "Yicheng"
+    - family-names: "Song"
+      given-names: "Kaitao"
+  title: "RhetoriFact: Disentangling Rhetorical Invariance and Factual Discrimination in Evidence-Grounded LLM Judges"
+  journal: "arXiv preprint arXiv:2612.20370"
+  url: "https://arxiv.org/pdf/2612.20370"
+  year: 2026

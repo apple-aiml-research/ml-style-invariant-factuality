@@ -1,6 +1,6 @@
-# RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges
+# RhetoriFact: Disentangling Rhetorical Invariance and Factual Discrimination in Evidence-Grounded LLM Judges
 
-Code and scripts for paper.
+Code and scripts for the paper ([arXiv:2612.20370](https://arxiv.org/pdf/2612.20370)).
 
 ## Overview
 
@@ -240,9 +240,11 @@ This project is licensed under the Apple Sample Code License — see the [LICENS
 ## Citation
 
 ```bibtex
-@article{anonymous2027rhetorifact,
-  title={RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges},
-  author={Anonymous},
-  year={2027}
+@article{xu2026rhetorifact,
+  title={RhetoriFact: Disentangling Rhetorical Invariance and Factual Discrimination in Evidence-Grounded LLM Judges},
+  author={Xu, Juan and Liu, Yicheng and Song, Kaitao},
+  journal={arXiv preprint arXiv:2612.20370},
+  url={https://arxiv.org/pdf/2612.20370},
+  year={2026}
 }
 ```
